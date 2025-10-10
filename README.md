@@ -3,18 +3,17 @@ This is a test for idea9103 class
 
 # Quiz-8
 ## Part 1: Imaging Technique Inspiration
-### Inspiration: Yayoi Kusama’s Infinity Nets
+### Inspiration: teamlab Future world Singapore 
+The immersive installations by teamLab Singapore inspire me through their use of colour gradients, flowing particles, and light to create a meditative, dynamic atmosphere. I’m drawn to how their works simulate organic movement—blurring the boundary between the physical and digital. For my project, I want to translate this sense of continuous transformation by coding moving, glowing circles that flow across the canvas using colour transitions. 
+<img width="964" height="718" alt="Screenshot 2025-10-10 at 9 20 11 PM" src="https://github.com/user-attachments/assets/11137c14-552f-4fdd-a97b-bf534deb9629" />
 
-Yayoi Kusama’s *Infinity Nets* feature repetitive, hand-painted loops that create an entrancing, flowing rhythm. I’m inspired by the organic repetition and hypnotic depth created through simple geometric elements. For my project, I’d like to incorporate this idea of endless motion and repetition by coding a generative field of circles that pulse or shift subtly over time. This technique fits well with our assignment goal—representing artworks through code—because it captures texture, rhythm, and visual emotion through algorithmic movement.
-
-[Infinity Nets](https://www.myartbroker.com/artist-yayoi-kusama/10-facts/10-facts-about-yayoi-kusama-infinity-nets)  
-[Detail view](https://www.myartbroker.com/artist-yayoi-kusama/collection-infinity-nets/artwork-infinity-nets-signed-print-screenprint)
+<img width="959" height="715" alt="Screenshot 2025-10-10 at 9 20 28 PM" src="https://github.com/user-attachments/assets/0bcde15c-bd60-4b02-903b-3d5e995ed3e2" />
 
 ---
 
-## Part 2: Coding Technique Exploration
-### Technique: Perlin Noise for Organic Movement (p5.js)
+## Part 2: Coding Technique Exploration  
+### Technique: Perlin Noise for Organic Motion 
+Perlin noise can help me replicate the organic, fluid motion seen in teamLab’s installations. By using Perlin noise to influence the position, colour, or opacity of particles, I can simulate a smooth, continuous wave-like animation that feels natural rather than random. This technique will allow my generative design to echo the immersive, meditative quality of digital art environments.  
 
-I found an inspiring example of using **Perlin noise** in p5.js to animate smooth, natural variations in motion and shape. This coding technique can simulate the flowing, almost meditative rhythm found in Kusama’s works. By replacing random jitter with noise-based variation, I can create continuous wave-like motion that mirrors brushstrokes and gives digital forms a lifelike rhythm. This will help translate hand-painted qualities into a coded visual language.
+[Example Link: Perlin Noise Flow Field – The Coding Train](https://thecodingtrain.com/challenges/24-perlin-noise-flow-field)
 
-[Example Link](https://thecodingtrain.com/challenges/24-perlin-noise-flow-field)
